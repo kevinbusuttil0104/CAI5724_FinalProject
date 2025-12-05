@@ -17,15 +17,13 @@ The notebook assumes you have:
 - torch-scatter and torch-cluster for CPU / PyTorch 2.1
 - Jupyter Notebook
 
-I run it from a conda environment called `gearnet_cpu` on Ubuntu.
-
 ## How to run
 
 1. Clone or download this repository.
 2. Create / activate a conda env, install the dependencies, and register the Jupyter kernel.
 3. Make sure the EnzymeCommission dataset is available under:
 
-   `/home/exx/Crucial_4TB/projects/datasets/torchdrug`
+https://enzyme.expasy.org/
 
 4. Open `gearnet_ec_demo.ipynb` in Jupyter and run the cells from top to bottom.
 
